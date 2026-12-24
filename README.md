@@ -1,6 +1,8 @@
 # Blog-Api-NestJS
 
-Práctica de NestJS que apunta a construir una API de blog. Actualmente implementa un CRUD en memoria para el recurso `users`.
+> Repositorio archivado. Lo conservo como referencia de lo que practiqué; ya no lo mantengo.
+
+Práctica de NestJS con un CRUD de usuarios en memoria. Iba a ser la API de un blog, pero no llegué a hacer publicaciones ni comentarios. El CRUD con base de datos está en [NestjsCRUD](https://github.com/JeanCaicedo/NestjsCRUD).
 
 ![NestJS](https://img.shields.io/badge/NestJS%2011-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -11,7 +13,7 @@ Práctica de NestJS que apunta a construir una API de blog. Actualmente implemen
 
 ## Estado del proyecto
 
-Proyecto de aprendizaje en curso. Tiene el scaffolding del CLI de NestJS y un módulo de usuarios con endpoints CRUD (`GET`, `POST`, `PUT`, `DELETE`) cuyos datos viven en un array en memoria dentro del controller — aún no hay base de datos ni ORM conectados. El paquete se llama `my-blog-api` en `package.json` y la licencia es `UNLICENSED`.
+Tiene el scaffolding del CLI de NestJS y un módulo de usuarios con endpoints CRUD (`GET`, `POST`, `PUT`, `DELETE`) cuyos datos viven en un array en memoria dentro del controller — aún no hay base de datos ni ORM conectados.
 
 ## Stack
 

@@ -11,17 +11,17 @@ export class UsersController {
   private users: User[] = [
     {
       id: 1,
-      name: 'Mariana Lopes  ',
+      name: 'John Doe',
       email: 'john.doe@example.com',
     },
     {
       id: 2,
-      name: 'Nicolas Lopes',
+      name: 'Jane Doe',
       email: 'jane.doe@example.com',
     },
     {
       id: 3,
-      name: 'Johann',
+      name: 'John Smith',
       email: 'john.smith@example.com',
     },
   ];
@@ -73,7 +73,7 @@ export class UsersController {
     const userIndex = this.users.findIndex((user) => user.id === Number(id))
 
     if (userIndex === -1) {
-      return { error: 'User not found' }
+      throw new NotFoundException('User not found')
     }
 
     const originalUser = this.users[userIndex]
